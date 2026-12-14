@@ -87,7 +87,7 @@ I'm **Dhyey Pujara**, a **Computer Science Student & Full-Stack Software Enginee
     <td width="33.3%" valign="top">
       <h3>♟️ <a href="https://github.com/dhyeypuj/chess-trainer">Chess Trainer</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/Status-Phase%201%20Prep-1A1B27?style=flat-square&logo=lichess&logoColor=70A5FD" alt="Phase 1 Prep" />
+        <img src="https://img.shields.io/badge/Status-Phase%203%20Complete-1A1B27?style=flat-square&logo=lichess&logoColor=70A5FD" alt="Phase 3 Complete" />
         <img src="https://img.shields.io/badge/Engine-Stockfish-1A1B27?style=flat-square&logo=chessdotcom&logoColor=38BDAE" alt="Stockfish" />
       </p>
       <p>Local-first Stockfish-powered chess training, game review, and study software.</p>
