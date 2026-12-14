@@ -1,6 +1,6 @@
 <!-- Header Wave Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,55:2D3A6E,100:70A5FD&height=210&section=header&text=Dhyey%20Pujara&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20Student%20%26%20Full-Stack%20Software%20Engineer&descAlignY=58&descSize=18" alt="Dhyey Pujara Header Banner" width="100%" />
+  <img src="./assets/header-banner.svg" alt="Dhyey Pujara Header Banner" width="100%" />
 </p>
 
 <!-- Animated Typing Intro -->
@@ -115,5 +115,5 @@ I'm **Dhyey Pujara**, a **Computer Science Student & Full-Stack Software Enginee
 
 <!-- Footer Wave Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:70A5FD,45:2D3A6E,100:1A1B27&height=110&section=footer" alt="Footer Banner" width="100%" />
+  <img src="./assets/footer-banner.svg" alt="Footer Banner" width="100%" />
 </p>

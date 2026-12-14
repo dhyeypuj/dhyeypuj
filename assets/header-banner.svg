@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="100%" height="210">
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1A1B27" />
+      <stop offset="55%" stop-color="#2D3A6E" />
+      <stop offset="100%" stop-color="#70A5FD" />
+    </linearGradient>
+  </defs>
+  <path fill="url(#headerGrad)" d="M0,0 L1200,0 L1200,155 Q900,210 600,165 T0,175 Z" />
+  <text x="600" y="92" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="50" font-weight="700">Dhyey Pujara</text>
+  <text x="600" y="132" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Computer Science Student &amp; Full-Stack Software Engineer</text>
+</svg>
